@@ -1,0 +1,364 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:
+    linear-gradient(
+        rgba(0,0,0,0.55),
+        rgba(0,0,0,0.55)
+    ),
+    url("https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=2000");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    color:white;
+    min-height:100vh;
+    overflow-x:hidden;
+    transition:0.4s;
+}
+
+/* DARK MODE */
+.dark{
+    background:
+    linear-gradient(
+        rgba(0,0,0,0.75),
+        rgba(0,0,0,0.75)
+    ),
+    url("https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=2000");
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+}
+
+.hero h1{
+    font-family:'Playfair Display',serif;
+    font-size:6rem;
+    color:#f5d38b;
+
+    text-shadow:
+    0 0 10px rgba(255,215,0,.6),
+    0 0 20px rgba(255,215,0,.4),
+    0 0 40px rgba(255,215,0,.3);
+
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:700px;
+    font-size:1.15rem;
+    line-height:1.9;
+    color:#f0f0f0;
+}
+
+/* BUTTONS */
+
+button{
+    border:none;
+    cursor:pointer;
+    padding:14px 24px;
+    border-radius:30px;
+    font-size:15px;
+    font-weight:500;
+    margin-top:20px;
+
+    background:rgba(255,255,255,0.12);
+    color:white;
+
+    backdrop-filter:blur(12px);
+
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    background:rgba(255,255,255,0.18);
+}
+
+/* WORD OF THE DAY */
+
+.word-day{
+    max-width:800px;
+    margin:0 auto 50px;
+    text-align:center;
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(12px);
+
+    border:1px solid rgba(255,255,255,0.15);
+
+    border-radius:25px;
+
+    padding:35px;
+}
+
+.word-day h2{
+    font-family:'Playfair Display',serif;
+    margin-bottom:15px;
+}
+
+#dailyWord{
+    font-size:2rem;
+    font-weight:700;
+    color:#ffd280;
+}
+
+/* LETTER SECTION */
+
+.alphabet{
+    padding:40px 20px;
+}
+
+.letters{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+/* BOOK STYLE LETTERS */
+
+.letter{
+    width:90px;
+    height:120px;
+
+    background:
+    linear-gradient(
+        145deg,
+        #6b3e26,
+        #3f2417
+    );
+
+    border-radius:8px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:2rem;
+    font-weight:bold;
+
+    color:#f5d38b;
+
+    cursor:pointer;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.4);
+
+    transition:.4s;
+}
+
+.letter:hover{
+    transform:
+    translateY(-10px)
+    rotate(-3deg);
+
+    box-shadow:
+    0 20px 40px rgba(0,0,0,.6);
+}
+
+/* DICTIONARY CONTENT */
+
+#dictionaryContent{
+    max-width:1000px;
+    margin:40px auto;
+    padding:20px;
+}
+
+#dictionaryContent h2{
+    font-family:'Playfair Display',serif;
+    font-size:3rem;
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.placeholder{
+    text-align:center;
+    font-size:1.2rem;
+}
+
+/* WORD CARDS */
+
+.entry{
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(10px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    padding:25px;
+
+    border-radius:20px;
+
+    margin-bottom:20px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.3);
+
+    transition:.4s;
+}
+
+.entry:hover{
+    transform:translateY(-8px);
+}
+
+.entry h3{
+    color:#ffd280;
+    margin-bottom:10px;
+}
+
+/* QUOTES */
+
+.quotes{
+    padding:70px 20px;
+    text-align:center;
+}
+
+.quotes h2{
+    font-family:'Playfair Display',serif;
+    margin-bottom:30px;
+}
+
+.quote-card{
+    max-width:800px;
+    margin:15px auto;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(10px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:20px;
+
+    padding:25px;
+
+    line-height:1.8;
+}
+
+/* GALLERY */
+
+.gallery{
+    text-align:center;
+    padding:70px 20px;
+}
+
+.gallery h2{
+    font-family:'Playfair Display',serif;
+    margin-bottom:25px;
+}
+
+.gallery-box{
+    max-width:900px;
+    margin:auto;
+
+    padding:70px;
+
+    border-radius:25px;
+
+    border:2px dashed rgba(255,255,255,.25);
+
+    background:rgba(255,255,255,.05);
+}
+
+/* SECRET ENTRY */
+
+.secret{
+    text-align:center;
+    padding:80px 20px;
+}
+
+#secretMessage{
+    display:none;
+
+    margin-top:25px;
+
+    max-width:700px;
+
+    margin-left:auto;
+    margin-right:auto;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(10px);
+
+    border-radius:20px;
+
+    padding:25px;
+
+    line-height:1.8;
+}
+
+/* PARTICLES */
+
+.particles{
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    pointer-events:none;
+
+    background-image:
+    radial-gradient(
+        rgba(255,255,255,.35) 1px,
+        transparent 1px
+    );
+
+    background-size:80px 80px;
+
+    animation:floatParticles 35s linear infinite;
+}
+
+@keyframes floatParticles{
+
+    from{
+        transform:translateY(0);
+    }
+
+    to{
+        transform:translateY(-500px);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:3rem;
+    }
+
+    .hero p{
+        font-size:1rem;
+    }
+
+    .letter{
+        width:70px;
+        height:95px;
+        font-size:1.5rem;
+    }
+
+    #dictionaryContent h2{
+        font-size:2rem;
+    }
+}
